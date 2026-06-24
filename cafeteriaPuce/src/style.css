@@ -294,3 +294,26 @@ code {
     border-right-color: var(--border);
   }
 }
+.logo{
+  color: blue;
+  font-size: 1.5rem;
+  font-weight: bold;
+
+}
+.nav-bar > a{
+  color: darkgrey;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.4s ease;
+
+}
+
+.nav-bar > a:hover{
+  background-color: rgb(78, 180, 146);
+}
+.contenedor-principal{
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  
+}
