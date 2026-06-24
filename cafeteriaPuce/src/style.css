@@ -315,5 +315,51 @@ code {
   display: flex;
   justify-content: center;
   gap: 30px;
-  
+  flex-wrap: wrap;
+  padding: 0 20px;
+
+
+}
+.tarjetas{
+  background-color: beige;
+  padding: 25px;
+  width: 400px;
+  border-radius: 15px;
+  height: 450px;
+  box-shadow:0 4px 10px papayawhip ;
+
+
+}
+
+.tarjeta:hover{
+  transform: translateY(-10px);
+  box-shadow: 0 4px 10px powderblue;
+
+}
+
+.tarjeta h2{
+  margin-bottom: 15px;
+  color: #aa3bff;
+  text-align: center;
+
+}
+.tarjeta p{
+  font-size: 1rem;
+  margin-bottom: 20px;
+  color:#08060d;
+
+}
+
+.boton-tarjeta{
+  padding: 10px 20px;
+  background-color: violet;
+  color:#08060d;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 200px;
+
+}
+.boton-tarjeta:hover{
+  background-color: cadetblue;
+
 }
